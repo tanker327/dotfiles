@@ -139,3 +139,6 @@ command -v claude >/dev/null 2>&1 && claude update > /dev/null 2>&1 &!
 # Completions are added to fpath in the "Shell Completions" section above
 [ -d "$HOME/.grok/bin" ] && export PATH="$HOME/.grok/bin:$PATH"
 # <<< grok installer <<<
+
+# Multi-repo workspace helper (ws). Only add if the workspace exists on this machine
+[ -d "$HOME/projects/workspace/bin" ] && export PATH="$HOME/projects/workspace/bin:$PATH"
